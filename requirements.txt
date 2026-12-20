@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+scikit-learn
+catboost
+shap
+matplotlib
+seaborn
+jupyterlab

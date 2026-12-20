@@ -1,0 +1,10 @@
+# данные соревнования
+data/*
+!data/.gitkeep
+
+# служебное
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
+*.pyc
+.venv/
